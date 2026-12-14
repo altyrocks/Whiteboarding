@@ -39,4 +39,4 @@ Console.WriteLine("26.) Is this a good subarray?: " + ContiguousSubarraySum.Star
 Console.WriteLine("27.) Longest palindromic substring: " + LongestPalindromicSubstring.Start("cbbd"));
 Console.WriteLine("28.) Trapping rain water: " + TrappingRainWater.Start([0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1]));
 Console.WriteLine("29.) Remove characters in string: " + RemoveStringCharacters.Start("ab#z", "ac#z"));
-Console.WriteLine("30.) Total area of Circle, Rectangle, and Triangle: " + ShapeUtility.GetTotalArea(shapes));
+Console.WriteLine("30.) Total area of Circle, Square, and Rectangle: " + ShapeUtility.GetTotalArea(shapes));
