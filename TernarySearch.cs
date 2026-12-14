@@ -20,9 +20,11 @@ namespace Whiteboard
                     left = mid2 + 1;
                 else if (value < input[mid1])
                     right = mid1 - 1;
-                else 
+                else
+                {
                     left = mid1 + 1;
                     right = mid2 - 1;
+                }
             }
 
             return false;

@@ -4,7 +4,7 @@
     {
         public static int Start(int[] input)
         {
-            var max = 0;
+            var max = int.MinValue;
 
             foreach (var i in input)
             {

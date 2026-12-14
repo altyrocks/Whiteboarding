@@ -18,7 +18,8 @@ namespace Whiteboard
             int sumOfRemainders = 0;
 
             // key: remainder, value: index
-            var ramainderList = new Dictionary<int, int>();
+            // seed remainder 0 at index -1 so a good sub array can start at index 0
+            var ramainderList = new Dictionary<int, int> { [0] = -1 };
 
             for (int i = 0; i < input1.Length; i++)
             {
